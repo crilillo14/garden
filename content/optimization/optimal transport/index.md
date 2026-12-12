@@ -1,11 +1,5 @@
 
-> update: December 2026: I grew to enjoy Villani's personality through A birth of a theorem. reading his email chains with Clement was an inside scoop that you dont really get, and retruning to his Topics in OT: Old and new felt more alive and personable than prior. So, I'll be working through it... this is the path. Ignore all the rationalization of reading the Cambridge course notes.
-
-
-
-
-
-
+> update: December 2026: I grew to enjoy Villani's personality through A birth of a theorem. Returning to his *Topics in Optimal Transport* felt more alive and personable than prior. So, I'll be working through it... this is the path. Ignore all the rationale behind reading the Cambridge course notes. They're short, so it won't hurt to have them as supplement.
 
 
 This is a collection of notes on the subject of Optimal Transport, treating [Matthew Thorpe's Introduction to Optimal Transport] as an initial stepping stone into the problem formulation and conceptual frameworks it entails. 
