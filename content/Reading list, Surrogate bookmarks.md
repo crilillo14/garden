@@ -674,7 +674,7 @@ Terrence Tao's blog, notes on Lions' guest lecture on Mean Field Games https://t
 
 A survey of RL for mean field games https://arxiv.org/pdf/2205.12944
 
-Wong, I dont even know this is exciting https://arxiv.org/pdf/2001.01328
+Wong, I dont even know this but looks cool https://arxiv.org/pdf/2001.01328
 
 Write down what you've done, an opinion piece on Tao's blog pushing students to write down everything you think you know. https://terrytao.wordpress.com/career-advice/write-down-what-youve-done/
 
